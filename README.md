@@ -14,6 +14,10 @@ AI tool  ──stdio──▶  askadb-mcp (this bridge)  ──local pipe + key�
 
 Works with SQL Server, PostgreSQL, MySQL, Oracle, SQLite, Excel and CSV — and knows Odoo databases.
 
+[![AskaDB MCP server on Glama](https://glama.ai/mcp/servers/selectalabs/askadb-mcp/badges/score.svg)](https://glama.ai/mcp/servers/selectalabs/askadb-mcp)
+
+On [Glama](https://glama.ai/mcp/servers/selectalabs/askadb-mcp) you can browse the server's tools, check its quality score, and try it with the [MCP Inspector](https://glama.ai/mcp/inspector).
+
 ## Requirements
 
 1. [AskaDB](https://apps.microsoft.com/detail/9N9RGB8ZRK8N) on Windows (free).
