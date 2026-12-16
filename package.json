@@ -1,0 +1,16 @@
+{
+  "name": "askadb-mcp",
+  "version": "0.4.0",
+  "description": "MCP server for AskaDB: lets Claude, Cursor, Codex, VS Code and other AI tools read your databases through AskaDB, read-only.",
+  "license": "MIT",
+  "author": "Selecta Labs <selectaai.support@gmail.com>",
+  "homepage": "https://selectalabs.github.io/askadb/",
+  "repository": { "type": "git", "url": "git+https://github.com/selectalabs/askadb-mcp.git" },
+  "bugs": { "url": "https://github.com/selectalabs/askadb-mcp/issues" },
+  "keywords": ["mcp", "model-context-protocol", "database", "sql", "read-only", "claude", "cursor", "odoo", "sql-server", "postgresql"],
+  "bin": { "askadb-mcp": "src/bridge.js" },
+  "main": "src/bridge.js",
+  "files": ["src", "README.md", "SECURITY.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test test/*.test.js" }
+}
