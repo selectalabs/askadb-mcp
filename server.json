@@ -1,0 +1,12 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.selectalabs/askadb-mcp",
+  "title": "AskaDB",
+  "description": "Read-only SQL Server, PostgreSQL, MySQL, Oracle, SQLite and Excel access via the AskaDB app.",
+  "repository": { "url": "https://github.com/selectalabs/askadb-mcp", "source": "github" },
+  "websiteUrl": "https://selectalabs.github.io/askadb/",
+  "version": "0.4.1",
+  "packages": [
+    { "registryType": "npm", "identifier": "askadb-mcp", "version": "0.4.1", "transport": { "type": "stdio" } }
+  ]
+}

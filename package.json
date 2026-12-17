@@ -1,6 +1,7 @@
 {
   "name": "askadb-mcp",
-  "version": "0.4.0",
+  "version": "0.4.1",
+  "mcpName": "io.github.selectalabs/askadb-mcp",
   "description": "MCP server for AskaDB: lets Claude, Cursor, Codex, VS Code and other AI tools read your databases through AskaDB, read-only.",
   "license": "MIT",
   "author": "Selecta Labs <selectaai.support@gmail.com>",
